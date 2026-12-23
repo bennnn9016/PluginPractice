@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage SchemaVersion="1.0" AppVersion="1.0.0" ProductCode="{3E8B76E6-6512-4317-AD1D-B2F53727FCA7}">
+  <Components Description="2020-2024">
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD" SeriesMin="R24.0" SeriesMax="R24.3" />
+    <ComponentEntry AppName="PluginPractice" ModuleName="./Contents/PluginPractice.dll" LoadOnAutoCADStartup="True" />
+  </Components>
+</ApplicationPackage>
