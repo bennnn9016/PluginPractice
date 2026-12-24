@@ -27,7 +27,7 @@
 6. 使用既有 RibbonButtonCommand 處理指令呼叫。
 7. 使用既有 IconLoadService 載入 PNG 圖示。
 8. 確保按鈕與 CommandMethod 的指令名稱一致。
-9. 若要生成 Icon 生成32*32px 以符合 RibbonButton。
+9. 輸出時檔案須同步複製到 Buddle 裡面
 
 ## AutoCAD API 規範
 

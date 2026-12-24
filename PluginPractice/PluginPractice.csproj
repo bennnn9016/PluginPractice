@@ -32,7 +32,6 @@
   <ItemGroup>
     <Folder Include="Commands\" />
     <Folder Include="Forms\" />
-    <Folder Include="Images\" />
     <Folder Include="Services\" />
   </ItemGroup>
 
